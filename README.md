@@ -1,0 +1,20 @@
+# Lx8 Labs — Official Homebrew Tap (`LX8/homebrew-tap`)
+
+One-command local-first installation for **Lx8 Labs** open-source Rust engines (`GPL-3.0-or-later`, zero cloud telemetry, zero API keys).
+
+## Quick Install (macOS & Linux)
+
+```bash
+brew tap LX8/tap
+brew install tupa-epistemic-verifier
+brew install aimem-open-spec
+```
+
+## Included Formulas
+
+| Formula | Version | Focus | Repository & DOI |
+| :--- | :---: | :--- | :--- |
+| **`tupa-epistemic-verifier`** | `v0.5.1` | Zero-dependency Rust/WASM epistemic, Lean 4 & biomolecular verification engine | [LX8/tupa-epistemic-verifier](https://github.com/LX8/tupa-epistemic-verifier) · [DOI `10.5281/zenodo.24476044`](https://doi.org/10.5281/zenodo.24476044) |
+| **`aimem-open-spec`** | `v0.1.0` | Open local AI memory standard (`aimem.envelope.v1`), Popperian falsifier & `FP32/Q8/Q4` codec | [LX8/aimem-open-spec](https://github.com/LX8/aimem-open-spec) · [DOI `10.5281/zenodo.24476260`](https://doi.org/10.5281/zenodo.24476260) |
+
+🌐 [lx8labs.com](https://lx8labs.com) · [Investors & Partners](https://lx8labs.com/investors/) · [How We Know](https://howweknow.lx8labs.com/) · ✉️ `hi@lx8labs.com`
