@@ -7,8 +7,8 @@
 class TupaEpistemicVerifier < Formula
   desc "Zero-dependency Rust/WASM engine for Lean 4, epistemic & biomolecular verification"
   homepage "https://github.com/LX8/tupa-epistemic-verifier"
-  url "https://github.com/LX8/tupa-epistemic-verifier/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "ddfedddd31b8cbd6fccdd98a541e2a13683681d1061104e7a241a03f892ca485"
+  url "https://github.com/LX8/tupa-epistemic-verifier/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "3ffeeeaf4205b10330d66a225d418cbc704cc657bbe3cf752cfc3228fc8f86bc"
   license "GPL-3.0-or-later"
   head "https://github.com/LX8/tupa-epistemic-verifier.git", branch: "main"
 
@@ -20,6 +20,6 @@ class TupaEpistemicVerifier < Formula
 
   test do
     assert_match "Alpöge", shell_output("#{bin}/tupa-epistemic-verifier riemann-audit")
-    assert_match "70/70 mutants killed", shell_output("#{bin}/tupa-epistemic-verifier structural-selftest")
+    assert_match "75/75 mutants killed", shell_output("#{bin}/tupa-epistemic-verifier structural-selftest")
   end
 end
