@@ -14,7 +14,7 @@ brew install aimem-open-spec
 
 | Formula | Version | Focus | Repository & DOI |
 | :--- | :---: | :--- | :--- |
-| **`tupa-epistemic-verifier`** | `v0.5.1` | Zero-dependency Rust/WASM epistemic, Lean 4 & biomolecular verification engine | [LX8/tupa-epistemic-verifier](https://github.com/LX8/tupa-epistemic-verifier) · [DOI `10.5281/zenodo.24476044`](https://doi.org/10.5281/zenodo.24476044) |
+| **`tupa-epistemic-verifier`** | `v0.21.0` | Zero-dependency Rust/WASM verifier (`tev`): 19 engines (`351/351`), 245 Lean 4.34.1 proofs, AF3/3D bio, PQC & 6-lang PWA | [LX8/tupa-epistemic-verifier](https://github.com/LX8/tupa-epistemic-verifier) · [DOI `10.5281/zenodo.24476043`](https://doi.org/10.5281/zenodo.24476043) |
 | **`aimem-open-spec`** | `v0.1.0` | Open local AI memory standard (`aimem.envelope.v1`), Popperian falsifier & `FP32/Q8/Q4` codec | [LX8/aimem-open-spec](https://github.com/LX8/aimem-open-spec) · [DOI `10.5281/zenodo.24476260`](https://doi.org/10.5281/zenodo.24476260) |
 
 🌐 [lx8labs.com](https://lx8labs.com) · [Investors & Partners](https://lx8labs.com/investors/) · [How We Know](https://howweknow.lx8labs.com/) · ✉️ `hi@lx8labs.com`
