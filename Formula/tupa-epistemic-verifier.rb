@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Alexei Lemos Cavalcante Ferreira <ferreira.alexei@gmail.com>
+# SPDX-FileCopyrightText: 2026 Alexei Lemos Cavalcante Ferreira <hi@lx8labs.com>
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Official Homebrew formula for Lx8 Labs — Tupã Epistemic Verifier (zero-dependency Rust/WASM).
 # Install:
@@ -7,7 +7,7 @@
 
 class TupaEpistemicVerifier < Formula
   desc "Zero-dependency Rust/WASM verifier (tev): 30 engines, 533/533 mutants, 300 Lean 4"
-  homepage "https://github.com/LX8/tupa-epistemic-verifier"
+  homepage "https://lx8labs.com/verifier/"
   url "https://github.com/LX8/tupa-epistemic-verifier/archive/refs/tags/v0.21.1.tar.gz"
   sha256 "35ebf217c507d1d52e2e3bbddfa95154acd7f1eb9d1236ff6c9eb0756e7da62c"
   license "GPL-3.0-or-later"
@@ -17,6 +17,19 @@ class TupaEpistemicVerifier < Formula
 
   def install
     system "cargo", "install", *std_cargo_args
+  end
+
+  def caveats
+    <<~EOS
+      Run the offline 30-engine adversarial meta-verifier (533/533 planted mutants):
+        tev check
+        tev why
+
+      Browser playground (20 zero-upload checks in browser RAM):
+        https://lx8labs.com/verifier/
+      Source, 300 zero-Mathlib Lean 4.34.1 proofs & Zenodo DOI:
+        https://github.com/LX8/tupa-epistemic-verifier
+    EOS
   end
 
   test do
